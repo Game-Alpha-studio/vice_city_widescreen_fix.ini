@@ -1,0 +1,1 @@
+# vice_city_widescreen_fix.ini
